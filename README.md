@@ -8,7 +8,7 @@ This practice project uses fictional records. It shows how I would clean a custo
 
 **20 source rows → 13 records: 11 active entries and 2 flagged for review.**
 
-![Before and after excerpt showing how duplicate John Smith rows were merged while different customers with the same name were kept apart.](2-customer-list-preview.png)
+![Before and after excerpt showing how duplicate John Smith rows were merged while different customers with the same name were kept apart.](1-customer-list-preview.png)
 
 - **Matched seven duplicate pairs.** Standardized names, phone numbers, email addresses, state codes, and dates before comparing records.
 - **Kept same-name customers separate.** Two Houston entries for John Smith matched, but the New York entry had different contact details and stayed separate.
@@ -16,8 +16,8 @@ This practice project uses fictional records. It shows how I would clean a custo
 
 ## Download the Excel workbooks
 
-1. [Before: Original customer list](3-customer-list-before.xlsx)
-2. [After: Cleaned list and change log](4-customer-list-after.xlsx). Open the **What Was Fixed** sheet to see how the changes were handled.
+1. [Before: Original customer list](2-customer-list-before.xlsx)
+2. [After: Cleaned list and change log](3-customer-list-after.xlsx). Open the **What Was Fixed** sheet to see how the changes were handled.
 
 *Portfolio demonstration only. No client records are included.*
 
